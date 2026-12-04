@@ -137,7 +137,7 @@ Visión por computadora: detección de emociones por análisis geométrico facia
 Resuelvo problemas en **C++** y publico las soluciones, con comentarios y organizadas por dificultad y origen, en [**Competitive-Programming**](https://github.com/dvchinx/Competitive-Programming).
 
 <p align="center">
-  <a href="https://open.kattis.com/users/jesus-florez"><img src="https://img.shields.io/badge/Kattis-Top_13_Colombia_🇨🇴-FCD116?style=for-the-badge&labelColor=0A101F" alt="Kattis: Top 15 Colombia"></a>
+  <a href="https://open.kattis.com/users/dvchinx"><img src="https://img.shields.io/badge/Kattis-Top_13_Colombia_🇨🇴-FCD116?style=for-the-badge&labelColor=0A101F" alt="Kattis: Top 15 Colombia"></a>
   <a href="https://open.kattis.com/users/jesus-florez"><img src="https://img.shields.io/badge/AtCoder-Top_16_Colombia_🇨🇴-4B9FC9?style=for-the-badge&labelColor=0A101F" alt="Kattis: Top 6.000 global"></a>
 </p>
 
