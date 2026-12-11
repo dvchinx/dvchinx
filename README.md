@@ -149,11 +149,11 @@ I solve problems in **C++** and publish the solutions, commented and organized b
 
 <p align="center">
   <a href="https://open.kattis.com/users/dvchinx"><img src="https://img.shields.io/badge/Kattis-Top_13_Colombia_🇨🇴-FCD116?style=for-the-badge&labelColor=0A101F" alt="Kattis: Top 13 Colombia"></a>
-  <a href="https://atcoder.jp/users/dvchinx"><img src="https://img.shields.io/badge/AtCoder-Top_16_Colombia_🇨🇴-4B9FC9?style=for-the-badge&labelColor=0A101F" alt="AtCoder: Top 16 Colombia"></a>
+  <a href="https://atcoder.jp/users/dvchinx"><img src="https://img.shields.io/badge/AtCoder-Top_16_Colombia_🇨🇴-4B9FC9?style=for-the-badge&labelColor=0A101F" alt="AtCoder: Top 17 Colombia"></a>
 </p>
 
 <p>
-  <a href="https://codeforces.com/profile/dvchinx"><img src="https://img.shields.io/badge/Codeforces-dvchinx-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="https://codeforces.com/profile/dvchinx_"><img src="https://img.shields.io/badge/Codeforces-dvchinx_-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
   <a href="https://atcoder.jp/users/dvchinx"><img src="https://img.shields.io/badge/AtCoder-dvchinx-222222?style=for-the-badge" alt="AtCoder"></a>
   <a href="https://open.kattis.com/users/dvchinx"><img src="https://img.shields.io/badge/Kattis-dvchinx-0A101F?style=for-the-badge" alt="Kattis"></a>
   <a href="https://github.com/dvchinx/Competitive-Programming#leetcode-solutions"><img src="https://img.shields.io/badge/LeetCode-solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
