@@ -21,7 +21,7 @@ I'm a **Software Engineer** focused on **backend with Java and Spring**. I care 
 
 - 🏦 I build **Backend + AI** systems for the financial sector: credit scoring and fraud detection with explainable ML (SHAP).
 - 🧱 I like **hexagonal architecture**: a clean, framework-free domain, tested against real infrastructure.
-- 🏆 **Top 13 in Colombia on [Kattis](https://open.kattis.com/users/dvchinx)** and **Top 16 in Colombia on [AtCoder](https://atcoder.jp/users/dvchinx)**. I also compete on Codeforces and solve problems on LeetCode.
+- 🏆 **Top 13 in Colombia on [Kattis](https://open.kattis.com/users/dvchinx)** and **Top 17 in Colombia on [AtCoder](https://atcoder.jp/users/dvchinx)**. I also compete on Codeforces and solve problems on LeetCode.
 - 🛰️ **Global Nominee** at the **NASA International Space Apps Challenge 2026**.
 - 🌱 I publish **open source** tools and write about what I learn on my tech [blog](https://blog.jesusflorez.cloud).
 - 🇨🇴 Based in Colombia, working in Spanish and English.
@@ -149,7 +149,7 @@ I solve problems in **C++** and publish the solutions, commented and organized b
 
 <p align="center">
   <a href="https://open.kattis.com/users/dvchinx"><img src="https://img.shields.io/badge/Kattis-Top_13_Colombia_🇨🇴-FCD116?style=for-the-badge&labelColor=0A101F" alt="Kattis: Top 13 Colombia"></a>
-  <a href="https://atcoder.jp/users/dvchinx"><img src="https://img.shields.io/badge/AtCoder-Top_16_Colombia_🇨🇴-4B9FC9?style=for-the-badge&labelColor=0A101F" alt="AtCoder: Top 17 Colombia"></a>
+  <a href="https://atcoder.jp/users/dvchinx"><img src="https://img.shields.io/badge/AtCoder-Top_17_Colombia_🇨🇴-4B9FC9?style=for-the-badge&labelColor=0A101F" alt="AtCoder: Top 17 Colombia"></a>
 </p>
 
 <p>
